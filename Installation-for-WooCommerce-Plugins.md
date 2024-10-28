@@ -1,12 +1,12 @@
-Razer Merchant Services Wordpress WooCommerce Plugin
+Fiuu Payment Wordpress WooCommerce Plugin
 =====================
 
-Razer Merchant Services Plugin for Wordpress WooCommerce Shopping Cart developed by Razer Merchant Services technical team.
+Fiuu Plugin for Wordpress WooCommerce Shopping Cart developed by Fiuu technical team.
 
 Notes
 -----
 
-Razer Merchant Services is not responsible for any problems that might arise from the use of this module. 
+Fiuu is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support@fiuu.com 
 
@@ -14,11 +14,11 @@ assistance, please email support@fiuu.com
 
 Downloads (Choose only one)
 ---------------------------  
-* [WooCommerce Razer Merchant Services Normal Plugin](https://github.com/user-attachments/files/17537198/woocommerce_rms_normal_3.2.4.zip)
+* [WooCommerce Fiuu Normal Plugin](https://github.com/user-attachments/files/17537198/woocommerce_rms_normal_3.2.4.zip)
  (_Recommended_)
 
 
-* [WooCommerce Razer Merchant Services Seamless Plugin](https://github.com/user-attachments/files/16706005/woocommerce_rms_seamless_6.1.8.zip)
+* [WooCommerce Fiuu Seamless Plugin](https://github.com/user-attachments/files/16706005/woocommerce_rms_seamless_6.1.8.zip)
 
 
 Installations
@@ -34,7 +34,7 @@ Installations
 
 5. Now, navigate to WooCommerce > Settings > Payment Gateways/Checkout.
 
-6. Click on the Payment Gateways | `Razer Merchant Services`, fill up the required Razer Merchant Services plugin admin configuration setting such as Merchant ID, Verify Key, Secret Key, and Account Type.
+6. Click on the Payment Gateways | `Fiuu`, fill up the required Fiuu plugin admin configuration setting such as Merchant ID, Verify Key, Secret Key, and Account Type.
 
    _Optional :_ Enable/Configure the other setting like `Ordering Plugins`, `Payment Title`, `Channel` if required. 
 
@@ -46,7 +46,7 @@ Installations
 
 7. Save the configuration setting.
 
-8. Log into [RazerMS Merchant Portal](https://portal.merchant.razer.com), click Transaction > Transaction Settings > End Point Setting.
+8. Log into [RFiuu Merchant Portal](https://portal.fiuu.com), click Transaction > Transaction Settings > End Point Setting.
 
 9. Fill in Callback URL with your shopping cart URL.
 
