@@ -14,11 +14,10 @@ assistance, please email support@fiuu.com
 
 Downloads (Choose only one)
 ---------------------------  
-* [WooCommerce Fiuu Normal Plugin](https://github.com/user-attachments/files/17841092/woocommerce_rms_normal_3.2.5.zip)
- (_Recommended_)
+* [WooCommerce Fiuu Normal Plugin](https://github.com/user-attachments/files/17954142/woocommerce_rms_normal_3.2.5.zip)(_Recommended_)
 
 
-* [WooCommerce Fiuu Seamless Plugin](https://github.com/user-attachments/files/17841095/woocommerce_rms_seamless_6.1.9.zip)
+* [WooCommerce Fiuu Seamless Plugin](https://github.com/user-attachments/files/17954148/woocommerce_rms_seamless_6.1.9.zip)
 
 Installations
 -------------
