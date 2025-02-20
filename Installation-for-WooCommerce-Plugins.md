@@ -44,7 +44,7 @@ Installations
 
 7. Save the configuration setting.
 
-8. Log into [RFiuu Merchant Portal](https://portal.fiuu.com), click Transaction > Transaction Settings > End Point Setting.
+8. Log into [Fiuu Merchant Portal](https://portal.fiuu.com), click Transaction > Transaction Settings > End Point Setting.
 
 9. Fill in Callback URL with your shopping cart URL.
 
