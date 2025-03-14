@@ -10,7 +10,7 @@ Fiuu is not responsible for any problems that might arise from the use of this m
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support@fiuu.com 
 
-![image](https://user-images.githubusercontent.com/19460508/79822453-c24e6380-83c3-11ea-91f7-acf8b97e8e2a.png)
+![image](https://github.com/user-attachments/assets/ce3f84f5-a48b-4e83-b414-963dfefad4e9)
 
 Downloads (Choose only one)
 ---------------------------  
@@ -18,6 +18,8 @@ Downloads (Choose only one)
 
 
 * [WooCommerce Fiuu Seamless Plugin](https://github.com/user-attachments/files/17954148/woocommerce_rms_seamless_6.1.9.zip)
+
+
 
 Installations
 -------------
