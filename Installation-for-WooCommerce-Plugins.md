@@ -17,7 +17,7 @@ Downloads (Choose only one)
 * [WooCommerce Fiuu Normal Plugin](https://github.com/user-attachments/files/17954142/woocommerce_rms_normal_3.2.5.zip)(_Recommended_)
 
 
-* [WooCommerce Fiuu Seamless Plugin](https://github.com/user-attachments/files/17954148/woocommerce_rms_seamless_6.1.9.zip)
+* [WooCommerce Fiuu Seamless Plugin](https://github.com/user-attachments/files/19279313/woocommerce_rms_seamless_6.2.0.zip)
 
 
 
