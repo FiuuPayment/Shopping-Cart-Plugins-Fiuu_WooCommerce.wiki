@@ -1,7 +1,7 @@
-Razer Merchant Services Wordpress ClassiPress Plugin
+Fiuu Wordpress ClassiPress Plugin
 =====================
 
-Razer Merchant Services Plugin for Wordpress ClassiPress Shopping Cart is developed by Razer Merchant Services technical team.
+Fiuu Plugin for Wordpress ClassiPress Shopping Cart is developed by Fiuu technical team.
 
 Supported version
 -----------
@@ -11,11 +11,11 @@ Notes
 -----
 Razer Merchant Services. is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
-assistance, please email support-sa@razer.com 
+assistance, please email support@fiuu.com 
 
 Downloads
 ---------
-* [WP ClassiPress RazerMS Normal Plugin](https://github.com/user-attachments/files/17699033/classipress_v1.1.zip)
+* [WP ClassiPress RazerMS Normal Plugin](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_WooCommerce/raw/refs/heads/downloads/zip/classipress_fiuu_normal_v1.1.zip)
 
 
 Installation
@@ -34,7 +34,7 @@ Installation
 
 7. Click `Razer Merchant Services` tab to configure the Razer Merchant Services back-end configuration. Choose the option to enable/disable the gateway and fill in the Merchant ID and Verify Key field. If you ain't get it. Please contact our support.
 
-8. Save the configuration. Then login to [RazerMS Merchant Portal](https://portal.merchant.razer.com).
+8. Save the configuration. Then login to [Fiuu Merchant Portal](https://portal.fiuu.com).
 
 9. Click on the `MERCHANT PROFILE` menu. Fill in Callback URL with your wordpress themes URL.
 
@@ -52,14 +52,14 @@ You can contribute to this plugin by sending the pull request to this repository
 
 Issues
 ------------
-Submit issue to this [repository](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support-sa@razer.com
+Submit issue to this [repository](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_WooCommerce/issues) or email to our support@fiuu.com
 
 Support
 -------
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com

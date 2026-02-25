@@ -1,24 +1,24 @@
-Razer Merchant Services Wordpress WooCommerce Plugin for RMS Indonesia
+Fiuu Wordpress WooCommerce Plugin for RMS Indonesia
 =====================
 
-Razer Merchant Services Plugin for Wordpress WooCommerce Shopping Cart developed by Razer Merchant Services technical team.
+Fiuu Plugin for Wordpress WooCommerce Shopping Cart developed by Fiuu technical team.
 
 Notes
 -----
 
-Razer Merchant Services is not responsible for any problems that might arise from the use of this module. 
+Fiuu is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
-assistance, please email support-sa@razer.com 
+assistance, please email support@fiuu.com 
 
 ![image](https://user-images.githubusercontent.com/9556484/209106590-db9509c4-7826-42c4-9023-6d512722d342.png)
 
 Downloads (Choose only one)
 ---------------------------  
-* [WooCommerce Razer Merchant Services Normal Plugin for RMS Indonesia](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/blob/master/dist/WooCommerce/v3.0.x/v3.0.2/woocommerce_rms_normal_id.zip)  
+* [WooCommerce Fiuu Normal Plugin for RMS Indonesia](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_WooCommerce/blob/master/dist/WooCommerce/v3.0.x/v3.0.2/woocommerce_rms_normal_id.zip?raw=true)  
 
 
 
-* [WooCommerce Razer Merchant Services Seamless Plugin for RMS Indonesia](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_WooCommerce/blob/master/dist/WooCommerce/v3.0.x/v3.0.2/woocommerce_rms_seamless_id.zip) (_Recommended_)
+* [WooCommerce Fiuu Seamless Plugin for RMS Indonesia](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_WooCommerce/blob/master/dist/WooCommerce/v3.0.x/v3.0.2/woocommerce_rms_seamless_id.zip?raw=true) (_Recommended_)
 
 Installations
 -------------
@@ -45,7 +45,7 @@ Installations
 
 7. Save the configuration setting.
 
-8. Log into [RazerMS Merchant Portal](https://portal.e2pay.co.id), click Transaction > Transaction Settings > End Point Setting.
+8. Log into [E2Pay Merchant Portal](https://portal.e2pay.co.id), click Transaction > Transaction Settings > End Point Setting.
 
 9. Fill in Callback URL with your shopping cart URL.
 
@@ -66,16 +66,16 @@ You can contribute to this plugin by sending the pull request to this repository
 Issues
 ------------
 
-Submit issue to this [repository](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support-sa@razer.com
+Submit issue to this [repository](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_WooCommerce/issues) or email to our support@fiuu.com
 
 
 Support
 -------
 
-Merchant Technical Support / Customer Care : support-sa@razer.com <br>
-Sales/Reseller Enquiry : sales-sa@razer.com <br>
-Marketing Campaign : marketing-sa@razer.com <br>
-Channel/Partner Enquiry : channel-sa@razer.com <br>
-Media Contact : media-sa@razer.com <br>
-R&D and Tech-related Suggestion : technical-sa@razer.com <br>
-Abuse Reporting : abuse-sa@razer.com
+Merchant Technical Support / Customer Care : support@fiuu.com <br>
+Sales/Reseller Enquiry : sales@fiuu.com <br>
+Marketing Campaign : marketing@fiuu.com <br>
+Channel/Partner Enquiry : channel@fiuu.com <br>
+Media Contact : media@fiuu.com <br>
+R&D and Tech-related Suggestion : technical@fiuu.com <br>
+Abuse Reporting : abuse@fiuu.com
