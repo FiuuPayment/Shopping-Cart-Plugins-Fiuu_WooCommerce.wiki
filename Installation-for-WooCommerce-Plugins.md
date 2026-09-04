@@ -12,17 +12,17 @@ assistance, please email support@fiuu.com
 
 ![image](https://github.com/user-attachments/assets/ce3f84f5-a48b-4e83-b414-963dfefad4e9)
 
-Downloads (Choose only one)
----------------------------  
-* [WooCommerce Fiuu Normal Plugin](https://github.com/user-attachments/files/23263299/woocommerce_rms_normal_3.2.7.zip) (_Recommended_)
+Downloads
+---------
+* [WooCommerce Fiuu Plugin](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_WooCommerce)
 
-* [WooCommerce Fiuu Seamless Plugin 6.2.2](https://github.com/user-attachments/files/25534585/woocommerce_rms_seamless_6.2.2.zip)
+*Note: both Normal and Seamless plugins are available in this repository — use the `woocommerce_rms_normal/` or `woocommerce_rms_seamless/` folder depending on which integration you need.*
 
 
 Installations
 -------------
 
-1. Download the plugin. (_Note: For sequential order numbers plugin, refer_ [_additional installation_](#additional-installation))
+1. Download this plugin from the repository above (`Code` > `Download ZIP`, or `git clone`) and extract the files. The folder you need is `woocommerce_rms_normal/` or `woocommerce_rms_seamless/`, depending on which integration you use.
 
 2. Now, login to your Wordpress backend dashboard, Navigate to Plugins menu.
 
@@ -66,7 +66,7 @@ You can contribute to this plugin by sending the pull request to this repository
 Issues
 ------------
 
-Submit issue to this [repository](https://github.com/RazerMS/WordPress_WooCommerce_WP-eCommerce_ClassiPress/issues) or email to our support@fiuu.com
+Submit issue to this [repository](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_WooCommerce/issues) or email to our support@fiuu.com
 
 
 Support
