@@ -22,6 +22,8 @@ Downloads
 Installations
 -------------
 
+![Code > Download ZIP](download-zip.png)
+
 1. Download this plugin from the repository above (`Code` > `Download ZIP`, or `git clone`) and extract the files. The folder you need is `woocommerce_rms_normal/` or `woocommerce_rms_seamless/`, depending on which integration you use.
 
 2. Now, login to your Wordpress backend dashboard, Navigate to Plugins menu.
